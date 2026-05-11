@@ -1,0 +1,6 @@
+﻿  Assembling Q1.asm...
+Q1.asm(7): error A2044: invalid character in file
+Q1.asm(114): error A2006: undefined symbol : msg
+Q1.asm(115): error A2006: undefined symbol : msg
+Q1.asm(116): error A2006: undefined symbol : msg
+C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: The command "ml.exe /c /nologo /Zi /Fo"LAB 2\Debug\Q1.obj" /W3 /errorReport:prompt  /TaQ1.asm" exited with code 1.

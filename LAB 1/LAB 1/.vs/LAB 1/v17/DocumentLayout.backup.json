@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\OS LAB\\LAB 1\\LAB 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09D42011-03FB-4896-A89E-3E4183D086BD}|LAB 1.vcxproj|E:\\OS LAB\\LAB 1\\LAB 1\\task1.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{09D42011-03FB-4896-A89E-3E4183D086BD}|LAB 1.vcxproj|solutionrelative:task1.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task1.asm",
+              "DocumentMoniker": "E:\\OS LAB\\LAB 1\\LAB 1\\task1.asm",
+              "RelativeDocumentMoniker": "task1.asm",
+              "ToolTip": "E:\\OS LAB\\LAB 1\\LAB 1\\task1.asm",
+              "RelativeToolTip": "task1.asm",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-21T23:07:44.924Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

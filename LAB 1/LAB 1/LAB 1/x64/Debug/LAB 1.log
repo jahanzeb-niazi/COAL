@@ -1,0 +1,7 @@
+﻿  Assembling task1.asm...
+task1.asm(1): error A2008: syntax error : .
+task1.asm(2): error A2008: syntax error : .
+task1.asm(3): error A2008: syntax error : .
+task1.asm(11): error A2008: syntax error : main
+task1.asm(11): error A2088: END directive required at end of file
+C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: The command "ml64.exe /c /nologo /Zi /Fo"LAB 1\x64\Debug\task1.obj" /W3 /errorReport:prompt  /Tatask1.asm" exited with code 1.
